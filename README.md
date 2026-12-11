@@ -734,7 +734,7 @@ Skills are the canonical workflow surface; maintained slash entries stay availab
 | Design system architecture | `/ecc:plan` + architect agent | architect |
 | Write code with tests first | `tdd-workflow` skill | tdd-guide |
 | Review code I just wrote | `/code-review` | code-reviewer |
-| Review a GitHub issue | `/ecc:issue-review` (plugin), `/issue-review` (manual install) | — (issue-review skill) |
+| Review a GitHub issue | `/ecc:issue-review` (plugin), `/issue-review` (manual install) |, (issue-review skill) |
 | Fix a failing build | `/build-fix` | build-error-resolver |
 | Run end-to-end tests | `e2e-testing` skill | e2e-runner |
 | Find security vulnerabilities | `/security-scan` | security-reviewer |
@@ -1768,7 +1768,7 @@ avoids truncated large JSON output observed with Copilot CLI 1.0.82 on macOS.
 Copilot registers a skill under the `name` in its `SKILL.md` frontmatter, not
 its directory name, so catalog folders whose names differ from their frontmatter
 (for example `scientific-db-pubmed-database`, which declares
-`name: pubmed-database`) still load — they are just listed under the frontmatter
+`name: pubmed-database`) still load, they are just listed under the frontmatter
 name.
 
 Agents work the same way:
